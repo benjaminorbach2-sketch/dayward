@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><title>Dayward</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Dayward"><meta name="theme-color" content="#05060b">
-<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png"><link rel="stylesheet" href="style.css"></head>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png"><link rel="stylesheet" href="style.css?v=2"></head>
 <body><canvas id="cv"></canvas><div id="tags" aria-hidden="true"></div>
 <div id="hud" hidden>
   <div class="row"><div class="left"><b id="score">0</b><span id="chain"></span></div><button id="pause" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8.5 6v12M15.5 6v12"/></svg></button></div>
@@ -13,7 +13,8 @@
   <button id="fire" aria-label="Fire"><svg viewBox="0 0 48 48"><path d="M24 5c3 8 12 13 12 24a12 12 0 0 1-24 0c0-6 4-8 5-14 3 2 4 4 4 7 3-4 4-9 3-17z"/></svg></button>
 </div>
 <section id="title" role="dialog" aria-modal="true" hidden><h1>Dayward</h1><p>It is dark all the way up. The only light is the one you shoot.</p><div class="btns"><button id="begin" class="main"></button><button id="fromStart">Start from the bottom</button><button class="snd"></button></div><p id="record" class="dim"></p></section>
-<section id="paused" role="dialog" aria-modal="true" class="panel" hidden><h2>Paused</h2><p>Drag to steer and hold the ember to fire. Shots light the cave but burn ember. Crystals, rings and shades give it back.</p><div class="btns"><button id="resume" class="main">Keep flying</button><button class="snd"></button><button id="quit">Leave the climb</button></div></section>
+<section id="paused" role="dialog" aria-modal="true" class="panel" hidden><h2>Paused</h2><p>Drag to steer and hold the ember to fire. Shots light the cave but burn ember. Crystals, trails, rings and shades give it back.</p><ul id="kit"></ul><div class="btns"><button id="resume" class="main">Keep flying</button><button class="snd"></button><button id="quit">Leave the climb</button></div></section>
+<section id="pick" role="dialog" aria-modal="true" class="panel" hidden><p class="dim" id="pickHead"></p><h2>Choose a spark</h2><div id="cards"></div></section>
 <section id="over" role="dialog" aria-modal="true" class="panel" hidden><div id="overBody"></div><div class="btns"><button id="again" class="main"></button><button id="restart">Start from the bottom</button><button id="overHome">Title</button></div></section>
 <section id="won" role="dialog" aria-modal="true" class="panel day" hidden><div id="wonBody"></div><div class="btns"><button id="wonAgain" class="main">Climb again</button><button id="wonHome">Title</button></div></section>
-<script type="module" src="js/main.js"></script></body></html>
+<script type="module" src="js/main.js?v=2"></script></body></html>
